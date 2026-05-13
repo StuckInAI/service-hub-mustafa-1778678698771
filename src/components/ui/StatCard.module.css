@@ -1,0 +1,82 @@
+.statCard {
+  padding: var(--space-6);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-size: var(--font-sm);
+  color: var(--gray-600);
+  font-weight: 500;
+  margin: 0 0 var(--space-2) 0;
+}
+
+.value {
+  font-size: var(--font-2xl);
+  font-weight: 700;
+  color: var(--gray-900);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.change {
+  font-size: var(--font-sm);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.positive {
+  color: var(--success-600);
+}
+
+.negative {
+  color: var(--danger-600);
+}
+
+.changeText {
+  color: var(--gray-500);
+  font-weight: 400;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+}
+
+.blue {
+  background-color: var(--primary-100);
+  color: var(--primary-600);
+}
+
+.green {
+  background-color: var(--success-50);
+  color: var(--success-600);
+}
+
+.orange {
+  background-color: var(--warning-50);
+  color: var(--warning-600);
+}
+
+.red {
+  background-color: var(--danger-50);
+  color: var(--danger-600);
+}
+
+.purple {
+  background-color: #f3e8ff;
+  color: #7c3aed;
+}
